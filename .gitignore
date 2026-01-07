@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+main.py
+test_browser_use.py
+requirementsx.txt
+.history/
+results_*.csv
+READMEX.md
+readme_video.md
